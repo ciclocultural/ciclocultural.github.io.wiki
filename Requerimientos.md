@@ -7,4 +7,4 @@
 
 ## Historias de Usuario
 
-- Como [rol] quiero [accion] para [objetivo]
+- Como visitante quiero poder acceder al mapa de rutas, para recordar las rodadas
